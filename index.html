@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vaishnavi Patil | DevOps Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#0f172a;
+      color:#fff;
+      line-height:1.6;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    /* HEADER */
+
+    header{
+      height:100vh;
+      background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+
+    header::before{
+      content:'';
+      position:absolute;
+      width:500px;
+      height:500px;
+      background:#3b82f6;
+      filter:blur(180px);
+      opacity:0.2;
+      top:-150px;
+      right:-100px;
+    }
+
+    header::after{
+      content:'';
+      position:absolute;
+      width:400px;
+      height:400px;
+      background:#8b5cf6;
+      filter:blur(160px);
+      opacity:0.2;
+      bottom:-120px;
+      left:-100px;
+    }
+
+    .hero{
+      z-index:1;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      font-weight:700;
+      margin-bottom:10px;
+    }
+
+    .hero h2{
+      color:#60a5fa;
+      font-size:1.5rem;
+      font-weight:400;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      max-width:700px;
+      margin:auto;
+      color:#cbd5e1;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 30px;
+      background:#3b82f6;
+      color:#fff;
+      text-decoration:none;
+      border-radius:40px;
+      transition:0.3s;
+      font-weight:500;
+    }
+
+    .btn:hover{
+      background:#2563eb;
+      transform:translateY(-3px);
+    }
+
+    /* SECTION */
+
+    section{
+      padding:80px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:2.5rem;
+      color:#60a5fa;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#94a3b8;
+    }
+
+    /* ABOUT */
+
+    .about{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    .about-card{
+      background:#1e293b;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .about-card h3{
+      margin-bottom:20px;
+      color:#60a5fa;
+    }
+
+    /* SKILLS */
+
+    .skills-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .skill-card{
+      background:#1e293b;
+      padding:25px;
+      border-radius:18px;
+      transition:0.3s;
+      border:1px solid transparent;
+    }
+
+    .skill-card:hover{
+      transform:translateY(-8px);
+      border:1px solid #3b82f6;
+    }
+
+    .skill-card h3{
+      margin-bottom:15px;
+      color:#60a5fa;
+    }
+
+    /* PROJECTS */
+
+    .project-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:30px;
+    }
+
+    .project-card{
+      background:#1e293b;
+      padding:30px;
+      border-radius:20px;
+      transition:0.3s;
+      box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .project-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .project-card h3{
+      color:#60a5fa;
+      margin-bottom:15px;
+    }
+
+    /* EDUCATION */
+
+    .timeline{
+      border-left:3px solid #3b82f6;
+      padding-left:30px;
+    }
+
+    .timeline-item{
+      margin-bottom:40px;
+      position:relative;
+    }
+
+    .timeline-item::before{
+      content:'';
+      position:absolute;
+      left:-39px;
+      top:5px;
+      width:15px;
+      height:15px;
+      background:#3b82f6;
+      border-radius:50%;
+    }
+
+    .timeline-item h3{
+      color:#60a5fa;
+    }
+
+    /* CONTACT */
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact p{
+      margin-bottom:15px;
+      color:#cbd5e1;
+    }
+
+    footer{
+      background:#020617;
+      padding:25px;
+      text-align:center;
+      color:#94a3b8;
+      font-size:14px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:2.5rem;
+      }
+
+      .hero h2{
+        font-size:1.1rem;
+      }
+
+      .about{
+        grid-template-columns:1fr;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO SECTION -->
+
+  <header>
+    <div class="hero container">
+      <h1>Vaishnavi Patil</h1>
+      <h2>DevOps Engineer | AWS Cloud Enthusiast</h2>
+
+      <p>
+        Passionate DevOps Engineer with hands-on experience in AWS Cloud,
+        CI/CD Pipeline Automation, Docker, Terraform, Jenkins, and Kubernetes.
+        Focused on building scalable and reliable cloud infrastructure solutions.
+      </p>
+
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <h2>About Me</h2>
+        <p>Professional Summary</p>
+      </div>
+
+      <div class="about">
+
+        <div class="about-card">
+          <h3>Who Am I?</h3>
+
+          <p>
+            Enthusiastic and results-driven DevOps Engineer with strong
+            foundational knowledge in cloud computing and automation.
+            Skilled in AWS services like EC2, S3, Lambda, RDS, VPC,
+            Load Balancer, and Auto Scaling.
+          </p>
+
+          <br>
+
+          <p>
+            Experienced in building CI/CD pipelines using Jenkins,
+            Git, Docker, and Terraform. Quick learner with excellent
+            problem-solving and teamwork skills.
+          </p>
+
+        </div>
+
+        <div class="about-card">
+          <h3>Personal Information</h3>
+
+          <p><strong>Email:</strong> patilvaishnaavi0111@gmail.com</p>
+          <p><strong>Phone:</strong> 9356696838</p>
+          <p><strong>Location:</strong> Pune, Maharashtra, India</p>
+          <p><strong>Languages:</strong> English, Hindi, Marathi</p>
+          <p><strong>Hobbies:</strong> Fitness, Traveling</p>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Technical Skills</h2>
+        <p>Technologies & Tools</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3>AWS Cloud</h3>
+          <p>EC2, S3, RDS, Lambda, VPC, ELB, Auto Scaling</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>DevOps Tools</h3>
+          <p>Docker, Kubernetes, Jenkins, Ansible</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Infrastructure</h3>
+          <p>Terraform, CloudFormation</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Version Control</h3>
+          <p>Git, GitLab, Bitbucket</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Operating Systems</h3>
+          <p>Linux/Bash, Windows</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Projects</h2>
+        <p>Featured Work</p>
+      </div>
+
+      <div class="project-grid">
+
+        <div class="project-card">
+
+          <h3>Three Tier Architecture Using Terraform</h3>
+
+          <p>
+            Designed and deployed a scalable and highly available
+            AWS infrastructure using Terraform.
+          </p>
+
+          <br>
+
+          <ul>
+            <li>Created secure VPC architecture</li>
+            <li>Hosted Web, Java & Database Applications</li>
+            <li>Implemented Auto Scaling & Load Balancer</li>
+            <li>Deployed Java Apps using Apache Tomcat</li>
+          </ul>
+
+        </div>
+
+        <div class="project-card">
+
+          <h3>CI/CD Pipeline Development</h3>
+
+          <p>
+            Automated application deployment and testing using
+            multiple CI/CD pipeline approaches.
+          </p>
+
+          <br>
+
+          <ul>
+            <li>S3 to S3 Deployment</li>
+            <li>CodeCommit to S3 Deployment</li>
+            <li>S3 to EC2 Deployment</li>
+            <li>Automated Testing & Version Deployment</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EDUCATION -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Education</h2>
+        <p>Academic Background</p>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <h3>B.Tech in Computer Science & Engineering</h3>
+          <p>SSIET Ghogaon | 2024</p>
+          <p>CGPA: 7.90</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Higher Secondary Education</h3>
+          <p>Maharashtra Board | 2020</p>
+          <p>Percentage: 60.92%</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Secondary School Certificate</h3>
+          <p>Maharashtra Board | 2018</p>
+          <p>Percentage: 89.40%</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CERTIFICATIONS -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Certifications</h2>
+        <p>Training & Achievements</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3>AWS Training Certificate</h3>
+          <p>Cloud & AWS Services Training Completed</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>DevOps Training Certificate</h3>
+          <p>CI/CD, Docker, Jenkins & Automation Training</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Contact Me</h2>
+        <p>Let's Connect</p>
+      </div>
+
+      <div class="contact">
+
+        <p>📧 patilvaishnaavi0111@gmail.com</p>
+        <p>📱 9356696838</p>
+        <p>📍 Pune, Maharashtra, India</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 Vaishnavi Patil | DevOps Portfolio
+  </footer>
+
+</body>
+</html>
